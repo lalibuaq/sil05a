@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_sil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_05a_sil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 542734,
+  "files": [
+    "27.png",
+    "amarillo-resized.jpg",
+    "amarillo.mp3",
+    "cafe-resized.jpg",
+    "cafe.mp3",
+    "favicon.ico",
+    "gris-resized.jpg",
+    "gris.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "lila-resized.jpg",
+    "lila.mp3",
+    "naranja-resized.jpg",
+    "naranja.mp3",
+    "prelit_05a_sil.jclic",
+    "prelit_05a_sil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "rojo-resized.jpg",
+    "rojo.mp3"
+  ]
+}
